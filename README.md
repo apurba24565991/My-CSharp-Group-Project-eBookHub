@@ -27,7 +27,7 @@ The main objective of this project is to create such an app where new authors ca
 19. registerAccount.
 
 # My Contribution:
-The first 9 functions - 
+The first 9 functions were implemented by me. I designed these frames and worked on their required functionalities..
 1. login, 
 2. deleteAccount,
 3. updateAccount,
@@ -36,6 +36,7 @@ The first 9 functions -
 6. publishBook,
 7. forgotPassword,
 8. resetPassword,
-9. resetPasswordOTPConfirmation were implemented by me. I designed these frames and worked on their required functionalities.
+9. resetPasswordOTPConfirmation
+
 
 # This repository maintains a separate record of my individual contribution alongside the final complete group project.

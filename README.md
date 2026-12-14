@@ -6,7 +6,7 @@ This repository contains my C# group project eBookHub and showcases my detailed 
 # My Proposed Project Idea:
 The main objective of this project is to create an application, where new authors can publish their e-books and readers can buy them at reasonable prices. This platform charges some commission from authors. As a result of this platform new authors can get a good chance to show their talent and earn. Again, readers get the benefit of reading new educative books. All the books published by the authors at first are judged by admin. If admin approves only then book is published else cancelled. Authors can check whether their book is approved or not and they can also view published books. Authors can also check commission policy and can take out commission amount. They can delete any book published by them. Readers can view book details, buy book through payment methods. They can also view their purchased books. Both readers and authors can provide review regarding books or platform. Admin manages and monitors whole process and profiles.  
 
-# Functions suggested by me:
+# Functionalities and Frames Proposed By Me:
 1. login, 
 2. deleteAccount,
 3. updateAccount,
@@ -43,7 +43,7 @@ The first 9 functions were implemented by me. I designed these frames and worked
 8. resetPassword,
 9. resetPasswordOTPConfirmation.
 
-I also contributed in designing the other frames. Some of the other frames also contain my designing idea a little bit. But as they were my groupmate part, so they mostly designed according to their own preference. 
+I also contributed in designing the other frames. Some of the other frames also contain my designing idea a little bit. But as they were my groupmate part, so they mostly designed according to their own preferences. 
 
 
 # This repository maintains a separate record of my individual contribution alongside the final complete group project.
